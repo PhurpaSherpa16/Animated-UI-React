@@ -1,79 +1,51 @@
-# UI Project Boilerplate
+# SOT — Premium UI Animation Components
 
-A modern, high-performance web application boilerplate built with React 19, Vite, and Tailwind CSS v4. This starter kit is designed for rapid development, allowing you to jumpstart your next project with a pre-configured, scalable architecture.
+A high-performance, polished collection of **State-of-the-Art (SOT)** UI components designed with **React 19**, **Framer Motion**, and **GSAP**. This library focuses on buttery-smooth transitions, grid-based layouts, and advanced scroll interactions.
 
-## 🚀 Objective
-The primary goal of this boilerplate is to provide a "pull and play" experience. Simply clone the repository, install dependencies, and you're ready to build. All essential configurations for styling, routing, and project structure are already in place.
+---
 
-## ✨ Key Features
-- **React 19**: Leverage the latest features and performance improvements of the React ecosystem.
-- **Vite 8**: Ultra-fast development server and optimized build process.
-- **Tailwind CSS v4**: Next-generation styling with the most advanced CSS-in-JS capabilities.
-- **React Router DOM 7**: Seamless client-side routing and navigation.
-- **Pre-configured Structure**: Clean and organized directory layout for layouts, routes, and features.
-- **ESLint Configured**: Out-of-the-box linting to maintain code quality.
+## ⚡ Core Features
 
-## 🛠 Tech Stack
-- **Framework**: [React](https://react.dev/)
-- **Build Tool**: [Vite](https://vitejs.dev/)
-- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
-- **Routing**: [React Router](https://reactrouter.com/)
-- **Language**: JavaScript (ESM)
+- **Grid Transitions**: Advanced layout transitions including Vertical, Horizontal, Center-pivoted, and Parallax effects.
+- **Smooth Interaction Ecosystem**: Integrated with **Lenis** and **Locomotive Scroll** for professional-grade inertial scrolling.
+- **Micro-Animations**: Custom burger menus, animated navigation systems, and interactive portfolio components.
+- **Page Transitions**: Seamless route orchestration using `AnimatePresence` for immersive SPA experiences.
+- **Next-Gen Styling**: Built with **Tailwind CSS v4** for performance-first, modern CSS workflows.
 
-## 📁 Project Structure
+## 🛠 Tech Stack (Scanned & Verified)
+
+- **Framework**: [React 19](https://react.dev/) (Latest stable)
+- **Build Tool**: [Vite 8](https://vitejs.dev/)
+- **Animation Engines**:
+  - [Motion](https://motion.dev/) (`motion/react`) for declarative UI animations.
+  - [GSAP](https://gsap.com/) for complex timeline-based sequencing.
+- **Scroll Libraries**: [Lenis](https://github.com/darkroomengineering/lenis) & [Locomotive Scroll](https://locomotivemtl.github.io/locomotive-scroll/).
+- **Styling**: [Tailwind CSS v4](https://tailwindcss.com/) + [Clsx](https://github.com/lukeed/clsx) & [Tailwind Merge](https://github.com/dcastil/tailwind-merge).
+- **Icons**: [Lucide React](https://lucide.dev/) & [React Icons](https://react-icons.github.io/react-icons/).
+- **Utilities**: [React Syntax Highlighter](https://github.com/react-syntax-highlighter/react-syntax-highlighter) for documentation previews.
+
+## 📁 Project Architecture
+
 ```text
-ui-project/
-├── public/              # Static assets
+ui-animation-practise/
 ├── src/
-│   ├── assets/          # Project images, icons, etc.
-│   ├── layout/          # Layout components (e.g., MainLayout.jsx)
-│   ├── projects/        # Feature-specific components
-│   ├── routes/          # Route definitions and management
-│   ├── App.jsx          # Main App entry point with routing
-│   ├── index.css        # Global styles & Tailwind imports
-│   └── main.jsx         # Application entry point
-├── package.json         # Scripts and dependencies
-└── vite.config.js       # Vite configuration
+│   ├── components/      # Reusable UI primitives (Buttons, Nav, Transitions)
+│   ├── layout/          # Main application wrappers
+│   ├── pages/
+│   │   ├── grid_transition/ # Vertical, Horizontal, Parallax, Center grids
+│   │   ├── nav/             # Advanced animated navigation
+│   │   └── portfolio/       # Animated showcase page
+│   ├── routes/          # Framer Motion-wrapped route definitions
+│   └── index.css        # Tailwind v4 configuration
+└── package.json         # Dependency manifest
 ```
 
-## 🏁 Getting Started
 
-### Prerequisites
-- [Node.js](https://nodejs.org/) (v18 or higher recommended)
-- [npm](https://www.npmjs.com/)
+## 📜 Configuration
+- **Tailwind v4**: Managed via Modern CSS imports in `src/index.css`.
+- **Routing**: Centralized in `src/routes/routes.jsx` with shared `PageTransition` wrappers.
 
-### Installation
-1. Clone the repository:
-   ```bash
-   git clone <repository-url>
-   cd ui-project
-   ```
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
-
-### Development
-Start the development server:
-```bash
-npm run dev
-```
-The application will be available at `http://localhost:5173`.
-
-### Production
-Build the project for production:
-```bash
-npm run build
-```
-Preview the production build locally:
-```bash
-npm run preview
-```
-
-## 📝 Configuration
-- **Tailwind CSS**: Managed via `@import "tailwindcss";` in `src/index.css`.
-- **Routes**: Define your application routes in `src/routes/routes.jsx`.
-- **Layouts**: Wrap your pages using components in `src/layout/`.
+Made for developers who care about the details. 🎬✨
 
 ---
 Happy Coding! 🚀
